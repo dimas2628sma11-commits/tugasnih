@@ -1,0 +1,12 @@
+#Many Values to Multipe Variables
+x, y, z = "Orange", "Banana", "Cherry"
+print(x)
+print(y)
+print(z)
+
+
+#On Value to Multipe Variables
+x = y = z = "Orange"
+print(x)
+print(y)
+print(z)

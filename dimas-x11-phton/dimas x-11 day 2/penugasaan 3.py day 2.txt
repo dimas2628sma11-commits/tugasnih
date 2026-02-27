@@ -1,0 +1,30 @@
+# Definisikan kelas dasar Venicle
+class Venicle:
+    def_init_(self, merk, tahun, warna):
+       self.merk = merk
+       self.tahun = tahun
+       self.warna = warna
+       
+    def tampilkan _info(self):
+        print(f"Merk: {self.merk}")
+        print(f"Taun: {self.tahun}")
+        print(f"Warna: {self.warna}")
+
+# Definisikan kelas turunan Car yang Mewarisi dari Venicle
+class Car(Venicle):
+    def _init_(self, merk, tahun, warna, model):
+        # Panggil konstruktor kelas dasar
+        super()._init_(merk, tahun, warna)
+        self.model = model
+
+        def tampilkan_info(self):
+            #Panggil metode kelas dasar unutk menampilkan kendaraan
+            super().tampilkan_info()
+            print(f"Model: {self.model}")
+
+#Program utama
+if_name_== "_main_":
+   car = Car("Toyota", 2022, "Merah", "Camry")
+
+   print(Info Kendaraan:")
+   car.tampilkan info()
